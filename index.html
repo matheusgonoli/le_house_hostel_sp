@@ -3,20 +3,30 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Le House Hostel SP | Hospedagem em São Paulo</title>
-  <meta name="description" content="Conheça o Le House Hostel SP, localizado no Jardim Aeroporto, em São Paulo. Confira comodidades, horários, localização e informações para contato." />
-  <meta name="theme-color" content="#2B343E" />
+  <title>Le House Hostel SP | A 900m de Congonhas — Do seu jeito, no seu tempo</title>
+  <meta name="description" content="Hospedagem acolhedora no Jardim Aeroporto, a 900m do Aeroporto de Congonhas (CGH) e 200m da futura Estação Washington Luís. Reserva direta sem taxas, Day Use e Guarda-Malas." />
+  <meta name="theme-color" content="#0B6E5C" />
+
+  <!-- Open Graph / WhatsApp -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Le House Hostel SP | Hospedagem em São Paulo" />
-  <meta property="og:description" content="Conheça o Le House Hostel SP, localizado no Jardim Aeroporto, em São Paulo. Confira comodidades, horários, localização e informações para contato." />
-  <meta property="og:image" content="img/logo.svg" />
+  <meta property="og:site_name" content="Le House Hostel SP" />
+  <meta property="og:title" content="Le House Hostel SP — Do seu jeito, no seu tempo" />
+  <meta property="og:description" content="A 900m do Aeroporto de Congonhas! Quartos privativos e compartilhados, Day Use, Guarda-Malas e Reserva Direta sem taxas de plataformas." />
+  <meta property="og:image" content="assets/img/logo.webp" />
+  <meta property="og:image:alt" content="Logo oficial Le House Hostel SP — Do seu jeito, no seu tempo" />
   <meta property="og:locale" content="pt_BR" />
 
-  <link rel="icon" type="image/svg+xml" href="img/logo.svg" />
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Le House Hostel SP — A 900m do Aeroporto de Congonhas" />
+  <meta name="twitter:description" content="Do seu jeito, no seu tempo. Reserva direta sem taxas, Day Use, Guarda-Malas, roupa de cama inclusa e pets bem-vindos." />
+  <meta name="twitter:image" content="assets/img/logo.webp" />
+
+  <link rel="icon" type="image/webp" href="assets/img/logo.webp" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -24,24 +34,25 @@
       theme: {
         extend: {
           colors: {
-            ink: '#2B343E',
-            inksoft: '#3D4A57',
-            brand: '#DE7A3A',
-            branddark: '#C46426',
-            coral: '#D95A43',
-            teal: '#3F8F96',
-            tealdark: '#2F6F75',
-            cream: '#FAF5EC',
-            sand: '#F0E6D6',
-            sanddark: '#E4D5BE'
+            ink: '#1E262E',
+            inksoft: '#465461',
+            brand: '#E85D2A',
+            branddark: '#C9481A',
+            amberwarm: '#F29B1A',
+            coral: '#D43B24',
+            teal: '#00A88F',
+            tealdark: '#0B6E5C',
+            cream: '#FAF8F4',
+            sand: '#F2ECE2',
+            sanddark: '#E5DAC8'
           },
           fontFamily: {
             display: ['Sora', 'system-ui', 'sans-serif'],
             body: ['Inter', 'system-ui', 'sans-serif']
           },
           boxShadow: {
-            card: '0 10px 30px -12px rgba(43,52,62,.18)',
-            pop: '0 18px 50px -18px rgba(43,52,62,.35)'
+            card: '0 10px 30px -12px rgba(30,38,46,.14)',
+            pop: '0 20px 50px -18px rgba(30,38,46,.28)'
           }
         }
       }
@@ -56,41 +67,42 @@
 
   <!-- ===== HEADER ===== -->
   <header id="site-header" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
-    <div class="bg-ink text-white/90 text-xs sm:text-[13px]">
-      <div class="max-w-6xl mx-auto px-4 py-2 flex items-center justify-center sm:justify-between gap-2">
-        <p class="flex items-center gap-2">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
-          <span>Rua Visconde de Ourem, 200 — Jardim Aeroporto, São Paulo/SP</span>
+    <!-- Barra superior compacta -->
+    <div class="bg-tealdark text-white text-xs sm:text-[13px]">
+      <div class="max-w-6xl mx-auto px-4 py-1.5 flex items-center justify-center sm:justify-between gap-3">
+        <p class="flex items-center gap-2 truncate">
+          <svg class="shrink-0 text-amberwarm" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <span class="truncate"><strong class="font-semibold">Rua Visconde de Ourém, 200</strong> — 900m de Congonhas (CGH)</span>
         </p>
-        <a class="hidden sm:inline-flex items-center gap-1.5 font-semibold text-white hover:text-sand transition-colors" href="tel:+5511943489008">
+        <a class="hidden sm:inline-flex items-center gap-1.5 font-semibold text-white hover:text-amberwarm transition-colors shrink-0" href="tel:+5511943489008">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
           (11) 94348-9008
         </a>
       </div>
     </div>
 
-    <nav class="bg-cream/90 backdrop-blur-md border-b border-ink/10" aria-label="Navegação principal">
+    <!-- Navegação principal enxuta -->
+    <nav class="bg-white/95 backdrop-blur-md border-b border-ink/10" aria-label="Navegação principal">
       <div class="max-w-6xl mx-auto px-4 h-[72px] flex items-center justify-between gap-4">
         <a href="#inicio" class="flex items-center gap-3 shrink-0" aria-label="Le House Hostel SP — Início">
-          <img src="img/logo.svg" alt="Logo Le House Hostel SP — Do seu jeito, no seu tempo" width="48" height="48" class="w-11 h-11 rounded-xl object-cover bg-white shadow-card ring-1 ring-ink/10" />
+          <img src="assets/img/logo.webp" alt="Logo oficial Le House Hostel SP — Do seu jeito, no seu tempo" width="48" height="48" class="w-11 h-11 rounded-xl object-contain bg-white p-0.5 shadow-card ring-1 ring-ink/10" />
           <span class="leading-tight">
-            <span class="block font-display font-bold text-[17px] tracking-tight">Le House Hostel <span class="text-brand">SP</span></span>
-            <span class="block text-[11px] uppercase tracking-[0.14em] text-ink/60 font-semibold">Do seu jeito, no seu tempo</span>
+            <span class="block font-display font-bold text-[16px] tracking-tight text-ink">Le House Hostel <span class="text-brand">SP</span></span>
+            <span class="block text-[10.5px] uppercase tracking-[0.12em] text-tealdark font-semibold">Do seu jeito, no seu tempo</span>
           </span>
         </a>
 
-        <ul class="hidden lg:flex items-center gap-1 text-[15px] font-medium">
-          <li><a class="nav-link" href="#inicio">Início</a></li>
-          <li><a class="nav-link" href="#sobre">Sobre</a></li>
-          <li><a class="nav-link" href="#comodidades">Comodidades</a></li>
-          <li><a class="nav-link" href="#tarifas">Tarifas</a></li>
-          <li><a class="nav-link" href="#localizacao">Localização</a></li>
-          <li><a class="nav-link" href="#contato">Contato</a></li>
+        <ul class="hidden lg:flex items-center gap-1 text-[14.5px] font-medium">
+          <li><a class="nav-link whitespace-nowrap" href="#quem-somos">Quem Somos</a></li>
+          <li><a class="nav-link whitespace-nowrap" href="#estrutura">Estrutura</a></li>
+          <li><a class="nav-link whitespace-nowrap" href="#servicos">Serviços</a></li>
+          <li><a class="nav-link whitespace-nowrap" href="#localizacao">Localização</a></li>
+          <li><a class="nav-link whitespace-nowrap" href="#contato">Contato</a></li>
         </ul>
 
-        <div class="flex items-center gap-3">
-          <a href="https://wa.me/5511943489008?text=Ol%C3%A1!%20Gostaria%20de%20obter%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20Le%20House%20Hostel%20SP." target="_blank" rel="noopener" class="btn-primary hidden sm:inline-flex">
-            Falar pelo WhatsApp
+        <div class="flex items-center gap-3 shrink-0">
+          <a href="https://wa.me/5511943489008?text=Ol%C3%A1!%20Quero%20fazer%20uma%20reserva%20direta%20sem%20taxas%20no%20Le%20House%20Hostel%20SP." target="_blank" rel="noopener" class="btn-primary !py-2.5 !px-5 text-sm whitespace-nowrap hidden sm:inline-flex">
+            Reservar
           </a>
           <button id="menu-btn" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl border border-ink/15 bg-white shadow-sm" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu">
             <svg id="icon-open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -99,16 +111,15 @@
         </div>
       </div>
 
-      <div id="mobile-menu" class="lg:hidden overflow-hidden mobile-collapsed bg-cream border-t border-ink/10">
+      <div id="mobile-menu" class="lg:hidden overflow-hidden mobile-collapsed bg-white border-t border-ink/10">
         <ul class="px-4 py-3 space-y-1 font-medium">
-          <li><a class="mobile-link" href="#inicio">Início</a></li>
-          <li><a class="mobile-link" href="#sobre">Sobre</a></li>
-          <li><a class="mobile-link" href="#comodidades">Comodidades</a></li>
-          <li><a class="mobile-link" href="#tarifas">Tarifas</a></li>
+          <li><a class="mobile-link" href="#quem-somos">Quem Somos</a></li>
+          <li><a class="mobile-link" href="#estrutura">Estrutura</a></li>
+          <li><a class="mobile-link" href="#servicos">Serviços</a></li>
           <li><a class="mobile-link" href="#localizacao">Localização</a></li>
           <li><a class="mobile-link" href="#contato">Contato</a></li>
           <li class="pt-2">
-            <a href="https://wa.me/5511943489008?text=Ol%C3%A1!%20Gostaria%20de%20obter%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20Le%20House%20Hostel%20SP." target="_blank" rel="noopener" class="btn-primary w-full">Falar pelo WhatsApp</a>
+            <a href="https://wa.me/5511943489008?text=Ol%C3%A1!%20Quero%20fazer%20uma%20reserva%20direta%20sem%20taxas%20no%20Le%20House%20Hostel%20SP." target="_blank" rel="noopener" class="btn-primary w-full">Reservar sem taxas</a>
           </li>
         </ul>
       </div>
@@ -118,271 +129,410 @@
   <main id="conteudo">
 
     <!-- ===== HERO ===== -->
-    <section id="inicio" class="relative overflow-hidden pt-[132px] lg:pt-[148px] pb-14 lg:pb-20 scroll-mt-28">
+    <section id="inicio" class="relative overflow-hidden pt-[138px] lg:pt-[154px] pb-16 lg:pb-24 scroll-mt-28">
       <div class="hero-blob blob-a" aria-hidden="true"></div>
       <div class="hero-blob blob-b" aria-hidden="true"></div>
       <div class="hero-grid" aria-hidden="true"></div>
 
       <div class="max-w-6xl mx-auto px-4 grid lg:grid-cols-[1.05fr_.95fr] gap-10 lg:gap-14 items-center relative">
         <div class="reveal">
-          <p class="inline-flex items-center gap-2 bg-white border border-ink/10 rounded-full pl-1.5 pr-4 py-1.5 text-[13px] font-semibold shadow-card">
-            <span class="inline-flex items-center gap-1 bg-teal text-white rounded-full px-2.5 py-1 text-[11px] uppercase tracking-wider">
-              <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse" aria-hidden="true"></span> Jardim Aeroporto
+          <p class="inline-flex flex-wrap items-center gap-2 bg-white border border-teal/25 rounded-full pl-1.5 pr-4 py-1.5 text-[13px] font-semibold shadow-card">
+            <span class="inline-flex items-center gap-1.5 bg-tealdark text-white rounded-full px-2.5 py-1 text-[11px] uppercase tracking-wider">
+              <span class="w-1.5 h-1.5 rounded-full bg-amberwarm animate-pulse" aria-hidden="true"></span> 900m de Congonhas (CGH)
             </span>
-            <span class="text-ink/70">Hospedagem prática em São Paulo</span>
+            <span class="text-ink/80">200m da futura Estação Washington Luís</span>
           </p>
 
-          <p class="mt-5 text-[13px] font-bold uppercase tracking-[0.22em] text-branddark">Le House Hostel SP</p>
-          <h1 class="font-display font-extrabold tracking-tight text-[clamp(2.1rem,5.2vw,3.6rem)] leading-[1.05] mt-2">
+          <p class="mt-5 text-[13px] font-bold uppercase tracking-[0.2em] text-branddark">Le House Hostel SP • Jardim Aeroporto</p>
+          <h1 class="font-display font-extrabold tracking-tight text-[clamp(2.1rem,5vw,3.55rem)] leading-[1.06] mt-2">
             Sua casa em São Paulo,<br />
             <span class="text-gradient">do seu jeito,</span> no seu tempo.
           </h1>
-          <p class="mt-5 text-[17px] leading-relaxed text-inksoft max-w-xl">
-            Hospedagem confortável, prática e acolhedora no Jardim Aeroporto — com comodidades para o seu dia a dia, horários claros e contato direto pelo WhatsApp.
+          <p class="mt-5 text-[16.5px] leading-relaxed text-inksoft max-w-xl">
+            A poucos minutos a pé do <strong class="text-ink">Aeroporto de Congonhas</strong>, na <strong class="text-ink">Rua Visconde de Ourém, 200</strong>. Quartos privativos e compartilhados com roupa de cama inclusa, <strong class="text-ink">Day Use</strong>, <strong class="text-ink">Guarda-Malas</strong> e atendimento direto pelo WhatsApp — <strong class="text-tealdark">sem taxas de plataformas</strong>.
           </p>
 
           <div class="mt-7 flex flex-col sm:flex-row gap-3">
-            <a href="https://wa.me/5511943489008?text=Ol%C3%A1!%20Gostaria%20de%20obter%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20Le%20House%20Hostel%20SP." target="_blank" rel="noopener" class="btn-primary text-base">
+            <a href="https://wa.me/5511943489008?text=Ol%C3%A1!%20Quero%20fazer%20uma%20reserva%20direta%20sem%20taxas%20no%20Le%20House%20Hostel%20SP." target="_blank" rel="noopener" class="btn-primary text-base">
               <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.1-.7l.4-.5c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.2-.7.5-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.5 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2l-.4-.2z"/></svg>
-              Falar pelo WhatsApp
+              Reserva Direta (Sem Taxas)
             </a>
-            <a href="#sobre" class="btn-secondary text-base">Conheça o hostel</a>
+            <a href="https://wa.me/5511943489008?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20Day%20Use%20ou%20Guarda-Malas%20no%20Le%20House%20Hostel%20SP." target="_blank" rel="noopener" class="btn-teal-outline text-base">
+              Day Use &amp; Guarda-Malas
+            </a>
           </div>
 
-          <dl class="mt-8 grid grid-cols-2 max-w-md gap-3">
+          <dl class="mt-8 grid grid-cols-3 max-w-lg gap-3">
             <div class="info-chip">
-              <dt class="info-label">Check-in</dt>
-              <dd class="info-value">13:00</dd>
+              <dt class="info-label">Aeroporto CGH</dt>
+              <dd class="info-value text-tealdark">900m</dd>
             </div>
             <div class="info-chip">
-              <dt class="info-label">Check-out</dt>
-              <dd class="info-value">12:00</dd>
+              <dt class="info-label">Linha 17-Ouro</dt>
+              <dd class="info-value text-branddark">200m</dd>
+            </div>
+            <div class="info-chip">
+              <dt class="info-label">Check-in / Out</dt>
+              <dd class="info-value text-[17px] sm:text-[19px]">13h / 12h</dd>
             </div>
           </dl>
         </div>
 
+        <!-- Mosaico de fotos reais no Hero -->
         <div class="reveal relative" style="transition-delay:.12s">
           <div class="grid grid-cols-2 gap-3 sm:gap-4">
-            <img src="img/quarto-casal.png" alt="Quarto de casal do Le House Hostel SP com cama arrumada" class="hero-img col-span-2 h-56 sm:h-64" loading="eager" />
-            <img src="img/sala-estar.png" alt="Sala de estar do hostel com TV e estante" class="hero-img h-40 sm:h-48" loading="lazy" />
-            <img src="img/area-convivencia.png" alt="Área de convivência com banco de madeira e decoração" class="hero-img h-40 sm:h-48" loading="lazy" />
-          </div>
-          <div class="hero-card-float">
-            <img src="img/logo.svg" alt="" width="40" height="40" class="w-10 h-10 rounded-lg object-cover" aria-hidden="true" />
-            <div class="leading-tight">
-              <p class="font-display font-bold text-sm">Le House Hostel SP</p>
-              <p class="text-xs text-ink/60">Rua Visconde de Ourem, 200</p>
+            <div class="col-span-2 aspect-[16/10] rounded-2xl overflow-hidden shadow-card ring-1 ring-ink/10 bg-sand">
+              <img src="assets/img/quarto-privativo.jpg" alt="Quarto privativo de casal no Le House Hostel SP com iluminação acolhedora e enxoval completo" class="w-full h-full object-cover hover:scale-[1.03] transition-transform duration-500" loading="eager" />
             </div>
-            <span class="ml-auto inline-flex items-center gap-1 text-xs font-bold text-tealdark bg-teal/10 rounded-full px-2.5 py-1">
-              <span class="w-1.5 h-1.5 rounded-full bg-teal" aria-hidden="true"></span> Aberto p/ contato
+            <div class="aspect-[4/3] rounded-2xl overflow-hidden shadow-card ring-1 ring-ink/10 bg-sand">
+              <img src="assets/img/sala-estar.jpg" alt="Sala de estar iluminada com sofá, TV e piso de madeira do Le House Hostel SP" class="w-full h-full object-cover hover:scale-[1.03] transition-transform duration-500" loading="lazy" />
+            </div>
+            <div class="aspect-[4/3] rounded-2xl overflow-hidden shadow-card ring-1 ring-ink/10 bg-sand">
+              <img src="assets/img/area-externa.webp" alt="Área externa de convivência com banco de madeira, parede terracota e varal de luzes" class="w-full h-full object-cover hover:scale-[1.03] transition-transform duration-500" loading="lazy" />
+            </div>
+          </div>
+
+          <div class="hero-card-float">
+            <img src="assets/img/logo.webp" alt="" width="44" height="44" class="w-11 h-11 rounded-lg object-contain bg-white p-0.5 ring-1 ring-ink/10" aria-hidden="true" />
+            <div class="leading-tight">
+              <p class="font-display font-bold text-sm text-ink">Le House Hostel SP</p>
+              <p class="text-xs text-ink/65">Rua Visconde de Ourém, 200 • CGH</p>
+            </div>
+            <span class="ml-auto inline-flex items-center gap-1.5 text-xs font-bold text-tealdark bg-teal/15 rounded-full px-3 py-1 shrink-0">
+              <span class="w-1.5 h-1.5 rounded-full bg-teal" aria-hidden="true"></span> Sem taxas
             </span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ===== SOBRE ===== -->
-    <section id="sobre" class="py-16 lg:py-24 bg-white relative scroll-mt-28">
+    <!-- ===== QUEM SOMOS ===== -->
+    <section id="quem-somos" class="py-16 lg:py-24 bg-white relative scroll-mt-28">
       <div class="max-w-6xl mx-auto px-4 grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
-        <div class="reveal order-2 lg:order-1 relative">
-          <div class="rounded-3xl overflow-hidden shadow-pop ring-1 ring-ink/10">
-            <img src="img/quarto-belitche.png" alt="Quarto com beliches de madeira do Le House Hostel SP" class="w-full h-[320px] sm:h-[420px] object-cover" loading="lazy" />
+        <div class="reveal order-2 lg:order-1 relative pb-6">
+          <div class="aspect-[4/3] rounded-3xl overflow-hidden shadow-pop ring-1 ring-ink/10 bg-sand">
+            <img src="assets/img/recepcao.webp" alt="Recepção do Le House Hostel SP com mapa-múndi, QR codes de atendimento e ponto de guarda-malas" class="w-full h-full object-cover" loading="lazy" />
           </div>
-          <div class="absolute -bottom-5 left-4 right-4 sm:left-6 sm:right-auto flex gap-3">
+          <div class="absolute bottom-0 left-4 right-4 sm:left-6 sm:right-auto flex flex-wrap gap-3">
             <div class="time-card">
-              <p class="text-[11px] uppercase tracking-widest font-bold text-white/80">Check-in</p>
-              <p class="font-display font-extrabold text-2xl">13:00</p>
+              <p class="text-[11px] uppercase tracking-widest font-bold text-white/85">Desde</p>
+              <p class="font-display font-extrabold text-xl sm:text-2xl">Fev / 2025</p>
             </div>
             <div class="time-card time-card-teal">
-              <p class="text-[11px] uppercase tracking-widest font-bold text-white/80">Check-out</p>
-              <p class="font-display font-extrabold text-2xl">12:00</p>
+              <p class="text-[11px] uppercase tracking-widest font-bold text-white/85">Check-in Flexível</p>
+              <p class="font-display font-extrabold text-xl sm:text-2xl">13h • Out 12h</p>
             </div>
           </div>
         </div>
 
         <div class="reveal order-1 lg:order-2">
-          <p class="section-eyebrow">Sobre o hostel</p>
-          <h2 class="section-title">Sobre o Le House Hostel SP</h2>
+          <p class="section-eyebrow">Quem Somos</p>
+          <h2 class="section-title">Acolhimento real desde fevereiro de 2025</h2>
           <p class="mt-4 text-inksoft leading-relaxed">
-            Localizado na <strong class="text-ink">Rua Visconde de Ourem, 200 — Jardim Aeroporto, São Paulo/SP</strong>, o Le House Hostel SP foi pensado para quem busca uma estadia simples, organizada e acolhedora, com fácil comunicação e informações claras.
+            O <strong class="text-ink">Le House Hostel SP</strong> nasceu em <strong class="text-ink">fevereiro de 2025</strong> com uma proposta simples e genuína: oferecer um espaço limpo, seguro e acolhedor no <strong class="text-ink">Jardim Aeroporto</strong> para quem chega ou parte pelo Aeroporto de Congonhas, viaja a trabalho, participa de eventos em São Paulo ou precisa de uma pausa confortável entre voos.
           </p>
           <p class="mt-3 text-inksoft leading-relaxed">
-            Por aqui, você encontra praticidade no dia a dia: cozinha nos quartos, Wi-Fi gratuito, ar-condicionado e uma estrutura que recebe bem — inclusive quem viaja com animais de estimação.
+            Sob o lema <strong class="text-tealdark">“Do seu jeito, no seu tempo”</strong>, recebemos hóspedes do Brasil e do mundo em quartos privativos e compartilhados, sempre com atendimento humano, flexibilidade e a liberdade de se sentir em casa — seja por algumas horas no Day Use ou em uma estadia completa.
           </p>
+
           <ul class="mt-6 grid sm:grid-cols-2 gap-3">
             <li class="about-item">
-              <span class="about-dot bg-brand" aria-hidden="true"></span>
-              Localização no Jardim Aeroporto
-            </li>
-            <li class="about-item">
               <span class="about-dot bg-teal" aria-hidden="true"></span>
-              Estrutura prática e funcional
+              900m do Aeroporto de Congonhas
             </li>
             <li class="about-item">
-              <span class="about-dot bg-coral" aria-hidden="true"></span>
-              Comodidades para o dia a dia
+              <span class="about-dot bg-brand" aria-hidden="true"></span>
+              200m da Estação Washington Luís
             </li>
             <li class="about-item">
-              <span class="about-dot bg-ink" aria-hidden="true"></span>
-              Contato rápido pelo WhatsApp
+              <span class="about-dot bg-amberwarm" aria-hidden="true"></span>
+              Ambiente familiar e pet-friendly
+            </li>
+            <li class="about-item">
+              <span class="about-dot bg-tealdark" aria-hidden="true"></span>
+              Atendimento direto no WhatsApp
             </li>
           </ul>
+
           <div class="mt-7 flex flex-col sm:flex-row gap-3">
-            <a href="#comodidades" class="btn-secondary">Ver comodidades</a>
-            <a href="#localizacao" class="btn-ghost">Onde estamos</a>
+            <a href="https://www.instagram.com/le_house_hostel_in_cgh/" target="_blank" rel="noopener" class="btn-secondary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+              Siga no Instagram
+            </a>
+            <a href="#estrutura" class="btn-ghost">Ver fotos dos espaços</a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ===== GALERIA / ESTRUTURA ===== -->
-    <section class="py-14 bg-cream border-y border-ink/10" aria-label="Fotos da estrutura">
+    <!-- ===== ESTRUTURA / FOTOS REAIS ===== -->
+    <section id="estrutura" class="py-16 lg:py-24 bg-cream border-y border-ink/10 scroll-mt-28" aria-label="Fotos reais da estrutura">
       <div class="max-w-6xl mx-auto px-4">
         <div class="flex items-end justify-between gap-4 flex-wrap reveal">
           <div>
-            <p class="section-eyebrow">Estrutura</p>
-            <h2 class="section-title text-2xl sm:text-3xl">Um pouco do espaço</h2>
+            <p class="section-eyebrow">Estrutura Real</p>
+            <h2 class="section-title">Conheça cada ambiente do hostel</h2>
           </div>
-          <p class="text-sm text-ink/60 max-w-sm">Fotos reais dos ambientes do hostel: quartos, sala, cozinha e áreas de convivência.</p>
+          <p class="text-sm text-inksoft max-w-md">
+            Fotos reais dos nossos espaços: sala de estar, quartos compartilhados com triliches, quarto privativo, recepção, área externa e cozinha. Clique em qualquer foto para ampliar.
+          </p>
         </div>
-        <div class="mt-7 grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
-          <figure class="reveal gallery-card"><img src="img/cozinha.png" alt="Cozinha com mesa e cadeiras" loading="lazy" /><figcaption>Cozinha</figcaption></figure>
-          <figure class="reveal gallery-card" style="transition-delay:.06s"><img src="img/espaco-coworking.png" alt="Espaço com mesa para trabalho e notebooks" loading="lazy" /><figcaption>Espaço de trabalho</figcaption></figure>
-          <figure class="reveal gallery-card" style="transition-delay:.12s"><img src="img/quarto-casal.png" alt="Quarto de casal aconchegante" loading="lazy" /><figcaption>Quarto de casal</figcaption></figure>
-          <figure class="reveal gallery-card" style="transition-delay:.18s"><img src="img/area-convivencia.png" alt="Cantinho de convivência externo" loading="lazy" /><figcaption>Convivência</figcaption></figure>
+
+        <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+          <figure class="reveal gallery-card" data-lightbox-src="assets/img/sala-estar.jpg" data-lightbox-caption="Sala de Estar — Ambiente amplo e iluminado com sofá, TV e ventilação natural.">
+            <img src="assets/img/sala-estar.jpg" alt="Sala de estar do Le House Hostel SP com sofá, TV e janela ampla" loading="lazy" />
+            <figcaption>
+              <span class="block font-display font-bold text-[15px]">Sala de Estar</span>
+              <span class="block text-xs text-white/80 font-normal">Sofá confortável, TV e área de descanso</span>
+            </figcaption>
+          </figure>
+
+          <figure class="reveal gallery-card" style="transition-delay:.05s" data-lightbox-src="assets/img/quarto-triliche.webp" data-lightbox-caption="Quartos Compartilhados com Triliches — Camas de madeira com roupa de cama inclusa, mantas e armários individuais.">
+            <img src="assets/img/quarto-triliche.webp" alt="Quarto compartilhado com triliche de madeira, roupa de cama branca inclusa, mantas e armários" loading="lazy" />
+            <figcaption>
+              <span class="block font-display font-bold text-[15px]">Quartos com Triliches</span>
+              <span class="block text-xs text-white/80 font-normal">Roupa de cama inclusa e armários com chave</span>
+            </figcaption>
+          </figure>
+
+          <figure class="reveal gallery-card" style="transition-delay:.1s" data-lightbox-src="assets/img/quarto-privativo.jpg" data-lightbox-caption="Quarto Privativo de Casal — Conforto, privacidade, iluminação aconchegante e enxoval completo.">
+            <img src="assets/img/quarto-privativo.jpg" alt="Quarto privativo de casal com cama arrumada, LED na cabeceira, espelho e toalhas" loading="lazy" />
+            <figcaption>
+              <span class="block font-display font-bold text-[15px]">Quarto Privativo</span>
+              <span class="block text-xs text-white/80 font-normal">Privacidade, TV e enxoval pronto para descanso</span>
+            </figcaption>
+          </figure>
+
+          <figure class="reveal gallery-card" data-lightbox-src="assets/img/recepcao.webp" data-lightbox-caption="Recepção & Guarda-Malas — Atendimento acolhedor, mapa dos viajantes e ponto seguro para bagagens.">
+            <img src="assets/img/recepcao.webp" alt="Recepção do Le House Hostel SP com mapa-múndi e placas de guarda-malas" loading="lazy" />
+            <figcaption>
+              <span class="block font-display font-bold text-[15px]">Recepção &amp; Guarda-Malas</span>
+              <span class="block text-xs text-white/80 font-normal">Atendimento próximo e bagagens seguras</span>
+            </figcaption>
+          </figure>
+
+          <figure class="reveal gallery-card" style="transition-delay:.05s" data-lightbox-src="assets/img/area-externa.webp" data-lightbox-caption="Área Externa — Cantinho acolhedor com banco de madeira, iluminação charmosa e ar fresco.">
+            <img src="assets/img/area-externa.webp" alt="Área externa do Le House Hostel SP com banco de madeira, almofadas e treliça verde" loading="lazy" />
+            <figcaption>
+              <span class="block font-display font-bold text-[15px]">Área Externa</span>
+              <span class="block text-xs text-white/80 font-normal">Espaço ao ar livre para relaxar</span>
+            </figcaption>
+          </figure>
+
+          <figure class="reveal gallery-card" style="transition-delay:.1s" data-lightbox-src="assets/img/cozinha.webp" data-lightbox-caption="Cozinha — Espaço limpo e organizado com mesa e utensílios para suas refeições.">
+            <img src="assets/img/cozinha.webp" alt="Cozinha do Le House Hostel SP com mesa, quatro cadeiras e pia" loading="lazy" />
+            <figcaption>
+              <span class="block font-display font-bold text-[15px]">Cozinha</span>
+              <span class="block text-xs text-white/80 font-normal">Praticidade para preparar suas refeições</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Mini tira complementar com outros ângulos reais -->
+        <div class="mt-5 grid sm:grid-cols-2 gap-4 sm:gap-5">
+          <figure class="reveal gallery-card !aspect-[16/9]" data-lightbox-src="assets/img/quarto-compartilhado.webp" data-lightbox-caption="Detalhe dos Quartos Compartilhados — Estrutura de madeira firme, lençóis limpos e mantas macias.">
+            <img src="assets/img/quarto-compartilhado.webp" alt="Outro ângulo do quarto compartilhado com beliche de madeira e roupa de cama inclusa" loading="lazy" />
+            <figcaption>
+              <span class="block font-display font-bold text-[15px]">Mais conforto no compartilhado</span>
+              <span class="block text-xs text-white/80 font-normal">Lençóis e mantas sempre higienizados</span>
+            </figcaption>
+          </figure>
+
+          <figure class="reveal gallery-card !aspect-[16/9]" style="transition-delay:.08s" data-lightbox-src="assets/img/quarto-privativo-tv.webp" data-lightbox-caption="Quarto Privativo com TV — Televisão, ventilador, toalhas e kit de boas-vindas.">
+            <img src="assets/img/quarto-privativo-tv.webp" alt="Quarto privativo com TV na parede, toalhas e bandeja de boas-vindas" loading="lazy" />
+            <figcaption>
+              <span class="block font-display font-bold text-[15px]">Privativo equipado com TV</span>
+              <span class="block text-xs text-white/80 font-normal">Ideal para descanso pré ou pós-voo</span>
+            </figcaption>
+          </figure>
         </div>
       </div>
     </section>
 
-    <!-- ===== COMODIDADES ===== -->
-    <section id="comodidades" class="py-16 lg:py-24 bg-white scroll-mt-28">
+    <!-- ===== SERVIÇOS DIFERENCIAIS & COMODIDADES ===== -->
+    <section id="servicos" class="py-16 lg:py-24 bg-white scroll-mt-28">
       <div class="max-w-6xl mx-auto px-4">
         <div class="text-center max-w-2xl mx-auto reveal">
-          <p class="section-eyebrow section-eyebrow-center">Comodidades</p>
-          <h2 class="section-title">Tudo para uma estadia tranquila</h2>
-          <p class="mt-3 text-inksoft">Comodidades disponíveis para a sua estadia, apresentadas de forma clara e direta.</p>
+          <p class="section-eyebrow section-eyebrow-center">Diferenciais &amp; Comodidades</p>
+          <h2 class="section-title">Pensado para quem viaja de verdade</h2>
+          <p class="mt-3 text-inksoft">Serviços sob medida para quem está em conexão em Congonhas, passando o dia em São Paulo ou buscando uma estadia prática sem surpresas.</p>
         </div>
 
+        <!-- 6 Serviços Diferenciais em destaque -->
         <ul class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5" role="list">
-          <li class="reveal amenity-card">
-            <span class="amenity-icon bg-teal/10 text-tealdark" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M12 19.5h.01"/></svg></span>
-            <h3>Wi-Fi gratuito</h3>
-            <p>Conectividade disponível para sua estadia.</p>
+          <li class="reveal amenity-card amenity-highlight">
+            <div class="flex items-center justify-between gap-2">
+              <span class="amenity-icon bg-brand/15 text-branddark" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              </span>
+              <span class="badge-pill badge-brand">Estadia por horas</span>
+            </div>
+            <h3>Day Use</h3>
+            <p>Precisa descansar, tomar um banho ou trabalhar entre voos? Reserve por horas sem pagar uma diária inteira.</p>
+            <a href="https://wa.me/5511943489008?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20disponibilidade%20e%20valores%20de%20Day%20Use%20no%20Le%20House%20Hostel%20SP." target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 mt-4 text-sm font-bold text-branddark hover:text-brand transition-colors">
+              Consultar Day Use no WhatsApp
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
           </li>
-          <li class="reveal amenity-card" style="transition-delay:.05s">
-            <span class="amenity-icon bg-brand/10 text-branddark" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1M3 8h14v6a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V8z"/><path d="M7 2v2M11 2v2M15 2v2"/></svg></span>
-            <h3>Café da manhã pago</h3>
-            <p>Café da manhã disponível como serviço pago.</p>
+
+          <li class="reveal amenity-card amenity-highlight" style="transition-delay:.05s">
+            <div class="flex items-center justify-between gap-2">
+              <span class="amenity-icon bg-teal/15 text-tealdark" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="6" y="7" width="12" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M9 11v5M15 11v5"/></svg>
+              </span>
+              <span class="badge-pill badge-teal">Seguro &amp; Prático</span>
+            </div>
+            <h3>Guarda-Malas</h3>
+            <p>Deixe sua bagagem em segurança a 900m de Congonhas e aproveite São Paulo leve, antes do check-in ou após o check-out.</p>
+            <a href="https://wa.me/5511943489008?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20o%20servi%C3%A7o%20de%20Guarda-Malas%20no%20Le%20House%20Hostel%20SP." target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 mt-4 text-sm font-bold text-tealdark hover:text-teal transition-colors">
+              Consultar Guarda-Malas no WhatsApp
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
           </li>
+
           <li class="reveal amenity-card" style="transition-delay:.1s">
-            <span class="amenity-icon bg-ink/5 text-ink" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="7" width="18" height="10" rx="2"/><path d="M7 17v2M17 17v2M7 11h4"/></svg></span>
-            <h3>Estacionamento pago</h3>
-            <p>Estacionamento disponível como serviço pago.</p>
+            <span class="amenity-icon bg-teal/12 text-tealdark" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 10h18v7H3zM5 10V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3M3 17v2M21 17v2"/></svg>
+            </span>
+            <h3>Roupa de Cama Inclusa</h3>
+            <p>Lençóis limpos, travesseiro e manta já inclusos na sua reserva — sem surpresas nem cobranças extras na chegada.</p>
           </li>
+
           <li class="reveal amenity-card">
-            <span class="amenity-icon bg-teal/10 text-tealdark" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M4 6l16 12M20 6L4 18M12 6l-2-2m2 2 2-2M12 18l-2 2m2-2 2 2"/></svg></span>
-            <h3>Ar-condicionado</h3>
-            <p>Climatização para o seu conforto.</p>
+            <span class="amenity-icon bg-coral/12 text-coral" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg>
+            </span>
+            <h3>Crianças e Pets Bem-Vindos</h3>
+            <p>Ambiente acolhedor que recebe famílias com crianças e seus animais de estimação com todo carinho.</p>
           </li>
+
           <li class="reveal amenity-card" style="transition-delay:.05s">
-            <span class="amenity-icon bg-coral/10 text-coral" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="8" r="3"/><path d="M4 20c0-3.5 3-6 7-6s7 2.5 7 6M18 4l1.5 1.5M20.5 7.5 22 9M17 9h3M16 5v3"/></svg></span>
-            <h3>Permite animais</h3>
-            <p>Hospedagem que recebe animais de estimação.</p>
+            <span class="amenity-icon bg-amberwarm/20 text-branddark" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="7" width="18" height="10" rx="2"/><path d="M7 17v2M17 17v2M7 11h4"/></svg>
+            </span>
+            <h3>Desconto em Estacionamento</h3>
+            <p>Viajando de carro? Oferecemos condição especial com desconto em estacionamento parceiro bem próximo ao hostel.</p>
           </li>
+
           <li class="reveal amenity-card" style="transition-delay:.1s">
-            <span class="amenity-icon bg-brand/10 text-branddark" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 11h16v2a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5v-2zM6 11V7a6 6 0 0 1 12 0v4M12 18v2"/></svg></span>
-            <h3>Cozinha em todos os quartos</h3>
-            <p>Praticidade com cozinha nos quartos.</p>
-          </li>
-          <li class="reveal amenity-card sm:col-span-2 lg:col-span-1" style="transition-delay:.15s">
-            <span class="amenity-icon bg-ink/5 text-ink" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10.5 13.5 3 11l18-7-7 18-2.5-7.5z"/><path d="M10.5 13.5 14 17"/></svg></span>
-            <h3>Traslado do aeroporto</h3>
-            <p>Serviço de traslado do aeroporto.</p>
+            <span class="amenity-icon bg-teal/12 text-tealdark" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v3M12 18v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M3 12h3M18 12h3"/><circle cx="12" cy="12" r="4"/></svg>
+            </span>
+            <h3>Check-in Flexível</h3>
+            <p>Horário padrão às 13:00 e check-out às 12:00, com flexibilidade combinada pelo WhatsApp para encaixar no seu voo.</p>
           </li>
         </ul>
+
+        <!-- Faixa compacta das demais comodidades da casa -->
+        <div class="reveal mt-8 rounded-2xl bg-cream border border-ink/10 p-5 sm:p-6 flex flex-wrap items-center justify-between gap-4">
+          <div class="flex flex-wrap items-center gap-x-6 gap-y-2.5 text-sm font-medium text-ink">
+            <span class="inline-flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-teal"></span>Wi-Fi gratuito</span>
+            <span class="inline-flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-brand"></span>Cozinha equipada</span>
+            <span class="inline-flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-amberwarm"></span>Sala de estar com TV</span>
+            <span class="inline-flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-tealdark"></span>Ar-condicionado / Ventilação</span>
+            <span class="inline-flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-coral"></span>Café da manhã opcional</span>
+          </div>
+          <a href="https://wa.me/5511943489008?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20as%20comodidades%20e%20servi%C3%A7os%20do%20Le%20House%20Hostel%20SP." target="_blank" rel="noopener" class="text-sm font-bold text-tealdark hover:text-brand transition-colors">
+            Tirar dúvida rápida →
+          </a>
+        </div>
       </div>
     </section>
 
-    <!-- ===== TARIFAS ===== -->
+    <!-- ===== RESERVA DIRETA ===== -->
     <section id="tarifas" class="py-16 lg:py-24 bg-ink text-white relative overflow-hidden scroll-mt-28">
       <div class="tariff-glow" aria-hidden="true"></div>
       <div class="max-w-6xl mx-auto px-4 relative">
-        <div class="text-center max-w-2xl mx-auto reveal">
-          <p class="section-eyebrow !text-sanddark">Tarifas de referência</p>
-          <h2 class="font-display font-extrabold tracking-tight text-3xl sm:text-4xl">Preços de referência</h2>
-          <p class="mt-3 text-white/70">Valores encontrados nas plataformas abaixo. Podem sofrer alterações conforme disponibilidade e condições de cada plataforma.</p>
+        <div class="reveal rounded-3xl bg-gradient-to-br from-tealdark via-tealdark to-[#084F42] p-7 sm:p-10 lg:p-12 ring-1 ring-teal/40 shadow-pop grid lg:grid-cols-[1.25fr_.75fr] gap-8 items-center">
+          <div>
+            <span class="inline-flex items-center gap-1.5 bg-amberwarm text-ink font-display font-bold text-xs uppercase tracking-wider px-3 py-1 rounded-full">
+              Vantagem Exclusiva • Direto no WhatsApp
+            </span>
+            <h2 class="font-display font-extrabold tracking-tight text-2xl sm:text-4xl mt-4 leading-tight">
+              Reserve direto com o hostel e garanta a melhor tarifa
+            </h2>
+            <p class="mt-3 text-white/85 leading-relaxed text-[15.5px] max-w-2xl">
+              Sem intermediários nem taxas extras: fale direto com a nossa recepção pelo WhatsApp para confirmar disponibilidade na hora e combinar <strong class="text-white">Check-in Flexível</strong>, <strong class="text-white">Day Use</strong> ou <strong class="text-white">Guarda-Malas</strong> no mesmo atendimento.
+            </p>
+
+            <ul class="mt-6 grid sm:grid-cols-3 gap-3 text-sm" role="list">
+              <li class="rounded-2xl bg-white/10 border border-white/15 px-4 py-3">
+                <p class="font-display font-bold text-amberwarm">Sem intermediários</p>
+                <p class="text-white/80 text-xs mt-0.5">Melhor condição falando direto conosco</p>
+              </li>
+              <li class="rounded-2xl bg-white/10 border border-white/15 px-4 py-3">
+                <p class="font-display font-bold text-amberwarm">Resposta rápida</p>
+                <p class="text-white/80 text-xs mt-0.5">Atendimento humano e confirmação imediata</p>
+              </li>
+              <li class="rounded-2xl bg-white/10 border border-white/15 px-4 py-3">
+                <p class="font-display font-bold text-amberwarm">Tudo no mesmo lugar</p>
+                <p class="text-white/80 text-xs mt-0.5">Diária, Day Use ou Guarda-Malas</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="flex flex-col gap-3">
+            <a class="btn-primary w-full text-base !py-3.5" target="_blank" rel="noopener" href="https://wa.me/5511943489008?text=Ol%C3%A1!%20Quero%20fazer%20uma%20reserva%20direta%20no%20Le%20House%20Hostel%20SP.%20Pode%20me%20passar%20disponibilidade%20e%20valores%3F">
+              Reservar Direto pelo WhatsApp
+            </a>
+            <a class="btn-outline-light w-full text-sm !py-3" target="_blank" rel="noopener" href="https://wa.me/5511943489008?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20valores%20de%20Day%20Use%20e%20Guarda-Malas%20no%20Le%20House%20Hostel%20SP.">
+              Consultar Day Use &amp; Guarda-Malas
+            </a>
+            <p class="text-center text-xs text-white/65 mt-1">Atendimento direto • (11) 94348-9008</p>
+          </div>
         </div>
-
-        <ul class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-4" role="list">
-          <li class="reveal tariff-card">
-            <div><p class="tariff-name">Booking.com</p><p class="tariff-hint">Diária de referência</p></div>
-            <p class="tariff-price">R$ 189</p>
-          </li>
-          <li class="reveal tariff-card tariff-featured" style="transition-delay:.05s">
-            <span class="tariff-badge">Menor ou maior valor</span>
-            <div><p class="tariff-name">Tripadvisor.com.br</p><p class="tariff-hint">Diária de referência</p></div>
-            <p class="tariff-price">R$ 193</p>
-          </li>
-          <li class="reveal tariff-card" style="transition-delay:.1s">
-            <div><p class="tariff-name">Wego</p><p class="tariff-hint">Diária de referência</p></div>
-            <p class="tariff-price">R$ 189</p>
-          </li>
-          <li class="reveal tariff-card">
-            <div><p class="tariff-name">Agoda</p><p class="tariff-hint">Diária de referência</p></div>
-            <p class="tariff-price">R$ 189</p>
-          </li>
-          <li class="reveal tariff-card" style="transition-delay:.05s">
-            <div><p class="tariff-name">Bluepillow</p><p class="tariff-hint">Diária de referência</p></div>
-            <p class="tariff-price">R$ 193</p>
-          </li>
-          <li class="reveal tariff-card tariff-cta" style="transition-delay:.1s">
-            <div>
-              <p class="tariff-name">Quer confirmar o melhor valor?</p>
-              <p class="tariff-hint !text-white/70">Fale direto com o hostel pelo WhatsApp.</p>
-            </div>
-            <a class="btn-primary w-full mt-2" target="_blank" rel="noopener" href="https://wa.me/5511943489008?text=Ol%C3%A1!%20Gostaria%20de%20obter%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20Le%20House%20Hostel%20SP.">Consultar disponibilidade</a>
-          </li>
-        </ul>
-
-        <p class="reveal mt-7 text-center text-[13px] text-white/60 max-w-3xl mx-auto">
-          Valores apresentados como referência e sujeitos a alterações conforme disponibilidade e condições da plataforma.
-        </p>
       </div>
     </section>
 
     <!-- ===== LOCALIZAÇÃO ===== -->
     <section id="localizacao" class="py-16 lg:py-24 bg-cream scroll-mt-28">
-      <div class="max-w-6xl mx-auto px-4 grid lg:grid-cols-[1fr_1fr] gap-8 items-stretch">
-        <div class="reveal bg-white rounded-3xl p-7 sm:p-10 shadow-card ring-1 ring-ink/10">
-          <p class="section-eyebrow">Localização</p>
-          <h2 class="section-title">Onde estamos</h2>
-          <address class="mt-5 not-italic space-y-4 text-[15px]">
-            <p class="font-display font-bold text-lg leading-snug">Le House Hostel SP</p>
-            <p class="flex gap-3 text-inksoft">
-              <span class="loc-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
-              <span>Rua Visconde de Ourem, 200<br />Jardim Aeroporto<br />São Paulo - SP<br />CEP 04632-020</span>
-            </p>
-            <p class="flex gap-3 text-inksoft">
-              <span class="loc-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M3 10h18"/></svg></span>
-              <span>Código de localização: <strong class="text-ink font-semibold">989M+98</strong>, Jardim Aeroporto, São Paulo - SP</span>
-            </p>
-          </address>
+      <div class="max-w-6xl mx-auto px-4 grid lg:grid-cols-2 gap-8 items-stretch">
+        <div class="reveal bg-white rounded-3xl p-7 sm:p-10 shadow-card ring-1 ring-ink/10 flex flex-col justify-between">
+          <div>
+            <p class="section-eyebrow">Localização Estratégica</p>
+            <h2 class="section-title">No coração do Jardim Aeroporto</h2>
+
+            <div class="mt-5 grid sm:grid-cols-2 gap-3">
+              <div class="rounded-2xl bg-teal/10 border border-teal/20 p-4">
+                <p class="text-xs font-bold uppercase tracking-wider text-tealdark">Aeroporto de Congonhas</p>
+                <p class="font-display font-extrabold text-xl text-ink mt-1">A 900 metros</p>
+                <p class="text-xs text-inksoft mt-0.5">Acesso rápido a pé ou de carro</p>
+              </div>
+              <div class="rounded-2xl bg-brand/10 border border-brand/20 p-4">
+                <p class="text-xs font-bold uppercase tracking-wider text-branddark">Futura Estação Washington Luís</p>
+                <p class="font-display font-extrabold text-xl text-ink mt-1">A 200 metros</p>
+                <p class="text-xs text-inksoft mt-0.5">Linha 17-Ouro do Metrô</p>
+              </div>
+            </div>
+
+            <address class="mt-6 not-italic space-y-3.5 text-[15px]">
+              <p class="flex gap-3 text-inksoft">
+                <span class="loc-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+                <span><strong class="text-ink">Rua Visconde de Ourém, 200</strong><br />Jardim Aeroporto — São Paulo - SP<br />CEP 04632-020</span>
+              </p>
+              <p class="flex gap-3 text-inksoft">
+                <span class="loc-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M3 10h18"/></svg></span>
+                <span>Código Plus Code: <strong class="text-ink font-semibold">989M+98</strong>, Jardim Aeroporto, São Paulo - SP</span>
+              </p>
+            </address>
+          </div>
+
           <div class="mt-7 flex flex-col sm:flex-row gap-3">
-            <a class="btn-primary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Visconde+de+Ourem,+200+-+Jardim+Aeroporto,+S%C3%A3o+Paulo+-+SP+04632-020">
-              Como chegar
+            <a class="btn-primary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Visconde+de+Our%C3%A9m,+200+-+Jardim+Aeroporto,+S%C3%A3o+Paulo+-+SP+04632-020">
+              Como chegar no Maps
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
             </a>
             <a class="btn-secondary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=989M%2B98+Jardim+Aeroporto+S%C3%A3o+Paulo+SP">Abrir código 989M+98</a>
           </div>
         </div>
 
-        <div class="reveal relative rounded-3xl overflow-hidden shadow-card ring-1 ring-ink/10 min-h-[340px] map-card" style="transition-delay:.1s">
-          <img src="img/sala-estar.png" alt="Ambiente interno do Le House Hostel SP" class="absolute inset-0 w-full h-full object-cover" loading="lazy" />
-          <div class="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/25 to-transparent" aria-hidden="true"></div>
+        <div class="reveal relative rounded-3xl overflow-hidden shadow-card ring-1 ring-ink/10 min-h-[360px] map-card" style="transition-delay:.1s">
+          <img src="assets/img/area-externa.webp" alt="Área externa acolhedora do Le House Hostel SP no Jardim Aeroporto" class="absolute inset-0 w-full h-full object-cover" loading="lazy" />
+          <div class="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/35 to-transparent" aria-hidden="true"></div>
           <div class="absolute bottom-0 inset-x-0 p-6 sm:p-8 text-white">
-            <p class="text-xs uppercase tracking-[0.18em] font-bold text-sand">Jardim Aeroporto • São Paulo</p>
-            <p class="font-display font-bold text-xl mt-1">Rua Visconde de Ourem, 200</p>
-            <p class="text-white/75 text-sm mt-1">Toque em “Como chegar” para abrir o trajeto no Google Maps.</p>
+            <p class="text-xs uppercase tracking-[0.18em] font-bold text-amberwarm">Jardim Aeroporto • São Paulo/SP</p>
+            <p class="font-display font-bold text-2xl mt-1">Rua Visconde de Ourém, 200</p>
+            <p class="text-white/80 text-sm mt-1.5">A 900m de Congonhas (CGH) e 200m da futura Estação Washington Luís (Linha 17-Ouro).</p>
           </div>
         </div>
       </div>
@@ -392,39 +542,45 @@
     <section id="contato" class="py-16 lg:py-24 bg-white scroll-mt-28">
       <div class="max-w-6xl mx-auto px-4 grid lg:grid-cols-[.9fr_1.1fr] gap-8">
         <div class="reveal">
-          <p class="section-eyebrow">Contato</p>
+          <p class="section-eyebrow">Contato Direto</p>
           <h2 class="section-title">Fale com a gente</h2>
-          <p class="mt-3 text-inksoft">Prefere mensagem direta? Chame no WhatsApp ou preencha o formulário — a mensagem chega pronta para envio.</p>
+          <p class="mt-3 text-inksoft">Prefere atendimento imediato? Chame no WhatsApp para Reserva Direta sem taxas, Day Use ou Guarda-Malas — ou preencha o formulário ao lado.</p>
 
           <ul class="mt-6 space-y-3">
+            <li>
+              <a href="https://wa.me/5511943489008?text=Ol%C3%A1!%20Quero%20fazer%20uma%20reserva%20direta%20sem%20taxas%20no%20Le%20House%20Hostel%20SP." target="_blank" rel="noopener" class="contact-row">
+                <span class="contact-icon contact-icon-wpp" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.1-.7l.4-.5c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.2-.7.5-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.5 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2l-.4-.2z"/></svg></span>
+                <span><span class="block text-xs uppercase tracking-widest font-bold text-ink/55">WhatsApp (Reserva Direta)</span><span class="block font-semibold">(11) 94348-9008</span></span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/le_house_hostel_in_cgh/" target="_blank" rel="noopener" class="contact-row">
+                <span class="contact-icon contact-icon-ig" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></span>
+                <span><span class="block text-xs uppercase tracking-widest font-bold text-ink/55">Instagram Oficial</span><span class="block font-semibold">@le_house_hostel_in_cgh</span></span>
+              </a>
+            </li>
             <li>
               <a href="tel:+5511943489008" class="contact-row">
                 <span class="contact-icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg></span>
                 <span><span class="block text-xs uppercase tracking-widest font-bold text-ink/55">Telefone</span><span class="block font-semibold">(11) 94348-9008</span></span>
               </a>
             </li>
-            <li>
-              <a href="https://wa.me/5511943489008?text=Ol%C3%A1!%20Gostaria%20de%20obter%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20Le%20House%20Hostel%20SP." target="_blank" rel="noopener" class="contact-row">
-                <span class="contact-icon contact-icon-wpp" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.1-.7l.4-.5c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.2-.7.5-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.5 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2l-.4-.2z"/></svg></span>
-                <span><span class="block text-xs uppercase tracking-widest font-bold text-ink/55">WhatsApp</span><span class="block font-semibold">(11) 94348-9008</span></span>
-              </a>
-            </li>
             <li class="contact-row-static contact-row">
               <span class="contact-icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
-              <span><span class="block text-xs uppercase tracking-widest font-bold text-ink/55">Endereço</span><span class="block font-medium text-[15px]">Rua Visconde de Ourem, 200 — Jardim Aeroporto, São Paulo - SP, 04632-020</span></span>
+              <span><span class="block text-xs uppercase tracking-widest font-bold text-ink/55">Endereço</span><span class="block font-medium text-[15px]">Rua Visconde de Ourém, 200 — Jardim Aeroporto, São Paulo - SP, 04632-020</span></span>
             </li>
           </ul>
 
-          <div class="mt-5 rounded-2xl bg-cream border border-ink/10 p-4 flex gap-3 text-sm text-inksoft">
-            <svg class="shrink-0 mt-0.5 text-branddark" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M12 11v5"/></svg>
-            <p><strong class="text-ink">Check-in 13:00</strong> • <strong class="text-ink">Check-out 12:00.</strong> Envie sua dúvida com datas e número de pessoas para agilizar o atendimento.</p>
+          <div class="mt-5 rounded-2xl bg-cream border border-teal/20 p-4 flex gap-3 text-sm text-inksoft">
+            <svg class="shrink-0 mt-0.5 text-tealdark" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M12 11v5"/></svg>
+            <p><strong class="text-ink">Check-in Flexível (padrão 13:00)</strong> • <strong class="text-ink">Check-out 12:00.</strong> Informe suas datas, horário do voo ou interesse em Day Use / Guarda-Malas para agilizar o atendimento.</p>
           </div>
         </div>
 
         <div class="reveal" style="transition-delay:.1s">
           <form id="contact-form" class="bg-cream rounded-3xl p-6 sm:p-8 ring-1 ring-ink/10 shadow-card" novalidate>
-            <h3 class="font-display font-bold text-xl">Enviar mensagem</h3>
-            <p class="text-sm text-ink/60 mt-1">Preencha os campos — abriremos o WhatsApp com tudo pronto.</p>
+            <h3 class="font-display font-bold text-xl">Solicitar orçamento no WhatsApp</h3>
+            <p class="text-sm text-ink/65 mt-1">Preencha os campos — abriremos o WhatsApp com a mensagem pronta para envio.</p>
 
             <div class="mt-5 grid sm:grid-cols-2 gap-4">
               <div class="field">
@@ -433,23 +589,30 @@
                 <p class="field-error" data-error-for="f-nome"></p>
               </div>
               <div class="field">
-                <label for="f-email">E-mail *</label>
-                <input id="f-email" name="email" type="email" autocomplete="email" placeholder="voce@email.com" required />
-                <p class="field-error" data-error-for="f-email"></p>
-              </div>
-              <div class="field">
-                <label for="f-tel">Telefone</label>
-                <input id="f-tel" name="telefone" type="tel" autocomplete="tel" placeholder="(11) 90000-0000" />
+                <label for="f-tel">WhatsApp / Telefone *</label>
+                <input id="f-tel" name="telefone" type="tel" autocomplete="tel" placeholder="(11) 90000-0000" required />
                 <p class="field-error" data-error-for="f-tel"></p>
               </div>
               <div class="field">
-                <label for="f-assunto">Assunto *</label>
-                <input id="f-assunto" name="assunto" type="text" placeholder="Ex.: Reserva / Valores / Localização" required />
+                <label for="f-email">E-mail</label>
+                <input id="f-email" name="email" type="email" autocomplete="email" placeholder="voce@email.com" />
+                <p class="field-error" data-error-for="f-email"></p>
+              </div>
+              <div class="field">
+                <label for="f-assunto">Serviço de interesse *</label>
+                <select id="f-assunto" name="assunto" required>
+                  <option value="Reserva Direta (Sem Taxas)">Reserva Direta (Sem Taxas)</option>
+                  <option value="Day Use (Estadia por Horas)">Day Use (Estadia por Horas)</option>
+                  <option value="Guarda-Malas">Guarda-Malas</option>
+                  <option value="Quarto Privativo">Quarto Privativo</option>
+                  <option value="Quarto Compartilhado">Quarto Compartilhado</option>
+                  <option value="Outras Informações">Outras Informações</option>
+                </select>
                 <p class="field-error" data-error-for="f-assunto"></p>
               </div>
               <div class="field sm:col-span-2">
-                <label for="f-msg">Mensagem *</label>
-                <textarea id="f-msg" name="mensagem" rows="4" placeholder="Olá! Gostaria de informações sobre..." required></textarea>
+                <label for="f-msg">Mensagem (datas, horário, nº de pessoas) *</label>
+                <textarea id="f-msg" name="mensagem" rows="4" placeholder="Ex.: Olá! Chego em Congonhas dia 15 às 10h, somos 2 pessoas..." required></textarea>
                 <p class="field-error" data-error-for="f-msg"></p>
               </div>
             </div>
@@ -457,10 +620,10 @@
             <p id="form-status" class="hidden mt-4 text-sm font-medium rounded-xl px-4 py-3" role="status" aria-live="polite"></p>
 
             <button type="submit" class="btn-primary w-full mt-5 text-base">
-              Enviar mensagem
+              Enviar pelo WhatsApp
               <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
             </button>
-            <p class="mt-3 text-xs text-ink/55 text-center">Ao enviar, o WhatsApp será aberto com sua mensagem — basta apertar “enviar” por lá.</p>
+            <p class="mt-3 text-xs text-ink/55 text-center">Ao enviar, o WhatsApp será aberto com sua mensagem pronta — basta clicar em enviar.</p>
           </form>
         </div>
       </div>
@@ -468,50 +631,77 @@
   </main>
 
   <!-- ===== FOOTER ===== -->
-  <footer class="bg-ink text-white pt-14 pb-7">
-    <div class="max-w-6xl mx-auto px-4 grid gap-10 md:grid-cols-[1.2fr_.8fr_.8fr]">
+  <footer class="bg-ink text-white pt-14 pb-7 border-t-4 border-teal">
+    <div class="max-w-6xl mx-auto px-4 grid gap-10 md:grid-cols-[1.25fr_.75fr_.9fr]">
       <div>
-        <div class="flex items-center gap-3">
-          <img src="img/logo.svg" alt="Logo Le House Hostel SP" width="44" height="44" class="w-11 h-11 rounded-xl object-cover bg-white" loading="lazy" />
-          <p class="font-display font-bold text-lg leading-tight">Le House Hostel SP<br /><span class="text-xs font-body font-medium text-white/60 tracking-wide">Do seu jeito, no seu tempo</span></p>
+        <div class="flex items-center gap-3.5">
+          <img src="assets/img/logo.webp" alt="Logo oficial Le House Hostel SP" width="54" height="54" class="w-13 h-13 rounded-xl object-contain bg-white p-1 shadow-card" loading="lazy" />
+          <div>
+            <p class="font-display font-bold text-lg leading-tight">Le House Hostel <span class="text-amberwarm">SP</span></p>
+            <p class="text-xs font-medium text-teal tracking-wide uppercase mt-0.5">Do seu jeito, no seu tempo</p>
+          </div>
         </div>
-        <address class="not-italic mt-5 text-sm text-white/70 leading-relaxed">
-          Rua Visconde de Ourem, 200<br />
-          Jardim Aeroporto, São Paulo - SP<br />
-          CEP 04632-020
+        <address class="not-italic mt-5 text-sm text-white/75 leading-relaxed">
+          Rua Visconde de Ourém, 200<br />
+          Jardim Aeroporto, São Paulo - SP • CEP 04632-020<br />
+          <span class="text-white/60">900m de Congonhas (CGH) • 200m da futura Estação Washington Luís</span>
         </address>
-        <p class="mt-3 text-sm text-white/70">Telefone: <a class="text-white font-semibold hover:text-sand" href="tel:+5511943489008">(11) 94348-9008</a></p>
+        <div class="mt-4 flex flex-wrap items-center gap-4 text-sm">
+          <a class="text-white font-semibold hover:text-amberwarm transition-colors" href="tel:+5511943489008">(11) 94348-9008</a>
+          <a class="inline-flex items-center gap-1.5 text-white/85 hover:text-amberwarm transition-colors" href="https://www.instagram.com/le_house_hostel_in_cgh/" target="_blank" rel="noopener">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            @le_house_hostel_in_cgh
+          </a>
+        </div>
       </div>
+
       <nav aria-label="Links rápidos">
-        <p class="footer-heading">Links rápidos</p>
+        <p class="footer-heading">Navegação</p>
         <ul class="mt-4 space-y-2.5 text-sm">
           <li><a class="footer-link" href="#inicio">Início</a></li>
-          <li><a class="footer-link" href="#sobre">Sobre</a></li>
-          <li><a class="footer-link" href="#comodidades">Comodidades</a></li>
-          <li><a class="footer-link" href="#tarifas">Tarifas</a></li>
+          <li><a class="footer-link" href="#quem-somos">Quem Somos</a></li>
+          <li><a class="footer-link" href="#estrutura">Estrutura</a></li>
+          <li><a class="footer-link" href="#servicos">Serviços &amp; Diferenciais</a></li>
+          <li><a class="footer-link" href="#tarifas">Reserva Direta</a></li>
           <li><a class="footer-link" href="#localizacao">Localização</a></li>
           <li><a class="footer-link" href="#contato">Contato</a></li>
         </ul>
       </nav>
+
       <div>
-        <p class="footer-heading">Atendimento</p>
-        <ul class="mt-4 space-y-2.5 text-sm text-white/70">
-          <li>Check-in: <strong class="text-white">13:00</strong></li>
+        <p class="footer-heading">Atendimento Direto</p>
+        <ul class="mt-4 space-y-2 text-sm text-white/75">
+          <li>Check-in: <strong class="text-white">13:00 (flexível sob consulta)</strong></li>
           <li>Check-out: <strong class="text-white">12:00</strong></li>
-          <li>Código: <strong class="text-white">989M+98</strong></li>
+          <li>Serviços: <strong class="text-white">Hospedagem, Day Use &amp; Guarda-Malas</strong></li>
+          <li>Plus Code: <strong class="text-white">989M+98</strong></li>
         </ul>
-        <a class="btn-primary mt-5 !py-2.5 text-sm w-full sm:w-auto" target="_blank" rel="noopener" href="https://wa.me/5511943489008?text=Ol%C3%A1!%20Gostaria%20de%20obter%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20Le%20House%20Hostel%20SP.">Reservar pelo WhatsApp</a>
+        <div class="mt-5 flex flex-col gap-2.5">
+          <a class="btn-primary !py-2.5 text-sm w-full" target="_blank" rel="noopener" href="https://wa.me/5511943489008?text=Ol%C3%A1!%20Quero%20fazer%20uma%20reserva%20direta%20sem%20taxas%20no%20Le%20House%20Hostel%20SP.">Reserva Direta sem Taxas</a>
+          <a class="btn-outline-light !py-2 text-xs w-full" target="_blank" rel="noopener" href="https://wa.me/5511943489008?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20Day%20Use%20e%20Guarda-Malas%20no%20Le%20House%20Hostel%20SP.">Consultar Day Use / Guarda-Malas</a>
+        </div>
       </div>
     </div>
+
     <div class="max-w-6xl mx-auto px-4 mt-10 pt-6 border-t border-white/10 flex flex-col sm:flex-row gap-2 items-center justify-between text-[13px] text-white/55">
-      <p>© <span id="ano">2026</span> Le House Hostel SP. Todos os direitos reservados.</p>
+      <p>© <span id="ano">2026</span> Le House Hostel SP. Desde fevereiro de 2025.</p>
       <p>Jardim Aeroporto • São Paulo/SP</p>
     </div>
   </footer>
 
+  <!-- ===== LIGHTBOX DA GALERIA ===== -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Visualização ampliada da foto">
+    <button id="lightbox-close" class="lightbox-close" aria-label="Fechar foto">&times;</button>
+    <figure class="lightbox-content">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
   <!-- ===== WHATSAPP FLUTUANTE ===== -->
-  <a id="wpp-float" href="https://wa.me/5511943489008?text=Ol%C3%A1!%20Gostaria%20de%20obter%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20Le%20House%20Hostel%20SP." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp com o Le House Hostel SP">
-    <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.1-.7l.4-.5c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.2-.7.5-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.5 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2l-.4-.2z"/></svg>
+  <a id="wpp-float" href="https://wa.me/5511943489008?text=Ol%C3%A1!%20Quero%20fazer%20uma%20reserva%20direta%20sem%20taxas%20no%20Le%20House%20Hostel%20SP." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp com o Le House Hostel SP">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.1-.7l.4-.5c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.2-.7.5-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.5 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2l-.4-.2z"/></svg>
+    <span class="hidden sm:inline text-sm font-display font-bold pr-1">WhatsApp</span>
   </a>
 
   <script src="js/script.js"></script>
