@@ -79,6 +79,46 @@ html {
   opacity: 1;
 }
 
+/* ===== ALTERNADOR DE IDIOMA [ PT | EN ] ===== */
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border-radius: 12px;
+  background: var(--sand);
+  border: 1px solid rgba(30, 38, 46, 0.12);
+  font-family: 'Sora', system-ui, sans-serif;
+}
+
+.lang-btn {
+  padding: 5px 9px;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--ink-soft);
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.lang-btn:hover {
+  color: var(--teal-dark);
+}
+
+.lang-btn.is-active {
+  background: var(--teal-dark);
+  color: #fff;
+  box-shadow: 0 4px 10px -4px rgba(11, 110, 92, 0.65);
+}
+
+.lang-sep {
+  font-size: 11px;
+  color: rgba(30, 38, 46, 0.28);
+  user-select: none;
+  padding-inline: 1px;
+}
+
 /* ===== BOTÕES ===== */
 .btn-primary,
 .btn-secondary,
